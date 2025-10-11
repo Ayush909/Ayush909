@@ -23,7 +23,7 @@ Here are some ideas to get you started:
 - 🔭 I’m currently working at [Avis Budget Group](https://www.avisbudgetgroup.com/) as a Software Development Engineer. 
 - 🌱 I’m all about the beautiful applications on the web. 
 
-- 👨‍💻 Checkout my portfolio at [https://ayush909.github.io/thatsme/](https://ayush909.github.io/thatsme)
+- 👨‍💻 Checkout my portfolio at [https://ayush.bluetunnel.in)
 
 - 📫 How to reach me **kushwahaayu9@gmail.com** / @[LinkedIn](https://www.linkedin.com/in/ayushsingh9/)
 
