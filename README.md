@@ -17,7 +17,7 @@ Here are some ideas to get you started:
  <img src = "https://capsule-render.vercel.app/api?type=waving&color=1C212A&height=200&section=header&text=Ayush%20Singh%20Kushwaha&fontSize=30&fontColor=fff"  /></div> -->
  
  
-<h1 align="center">Hi 👋, I'm Ayush Kushwaha</h1>
+<h1 align="center">Hi 👋, I'm Ayush </h1>
 <h3 align="center">Software Engineer</h3>
 
 - 🔭 I’m currently working at [Avis Budget Group](https://www.avisbudgetgroup.com/) as a Software Development Engineer. 
